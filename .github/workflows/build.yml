@@ -6,8 +6,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: arduino/setup-arduino-cli@v2
-      - run: arduino-cli core update-index --additional-urls $URL
-      - run: arduino-cli core install esp32:esp32@2.0.17 --additional-urls $URL
+      - run: arduino-cli core update-index --additional-urls https://dl.espressif.com/dl/package_esp32_index.json
+      - run: arduino-cli core install esp32:esp32@2.0.17 --additional-urls https://dl.espressif.com/dl/package_esp32_index.json
       - run: arduino-cli lib install LovyanGFX
       - run: mkdir -p sketch/frame_mvp
       - run: arduino-cli compile --fqbn esp32:esp32:esp32:PartitionScheme=no_ota,FlashMode=dio --output-dir out sketch/frame_mvp
