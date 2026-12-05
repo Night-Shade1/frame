@@ -4,9 +4,9 @@ jobs:
   build:
    runs-on: ubuntu-latest
    steps:
-    - uses: actions/checkout@4v
-    - uses: arduino/setup-arduino-cli@v2
-    - name: Build
+        - uses: actions/checkout@4v
+        - uses: arduino/setup-arduino-cli@v2
+        - name: Build
       run: |
        URL=https://espressif.github.io/arduino-esp32/package_esp32_index.json
        arduino-cli core update-index --additional-urls $URL
