@@ -21,7 +21,7 @@
 
 // ===================== SETTINGS YOU MAY CHANGE =====================
 #define PIN_CODE        "1234"   // exactly 4 digits. The phone page must send the same PIN.
-#define PANEL_ST7789    0        // 0 = ILI9341 (most boards). 1 = ST7789 (some newer boards).
+#define PANEL_ST7789    1        // 0 = ILI9341 (most boards). 1 = ST7789 (some newer boards).
 #define INVERT_COLORS   0        // set 1 if colours look inverted (white looks black)
 #define SWAP_RED_BLUE   0        // set 1 if reds and blues are swapped
 #define SCREEN_ROTATION 0        // 0 = portrait 240x320, 1 or 3 = landscape 320x240, 2 = portrait upside down
