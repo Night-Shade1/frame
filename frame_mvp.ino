@@ -3,7 +3,7 @@
   One constant photo. Sent from a phone over Bluetooth LE. Saved in the frame's flash,
   so it stays on screen after power cuts and after the phone's Bluetooth is turned off.
 
-  Board: ESP32-2432S028 "Cheap Yellow Display" (2.8 inch, 240 x 320).
+  Board: ESP32-2432S028 "Cheap Yellow Display" (2.4 inch, 240 x 320).
   Libraries: LovyanGFX (install it from the Library Manager).
   Board package: "esp32 by Espressif Systems" version 2.0.17.
   Arduino IDE settings: Board = "ESP32 Dev Module", Partition Scheme = "No OTA (2MB APP/2MB SPIFFS)".
@@ -81,7 +81,7 @@ public:
     }
     {
       auto cfg = _light.config();
-      cfg.pin_bl = 21;
+      cfg.pin_bl = 27;
       cfg.invert = false;
       cfg.freq = 44100;
       cfg.pwm_channel = 7;
